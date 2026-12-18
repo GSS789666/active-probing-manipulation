@@ -2,7 +2,7 @@
 
 **When does an extra image help a robot decide what to test?** A test lift can reveal whether a grasp will hold. It can also shift the workpiece enough to spoil the final placement. These experiments track both effects in MuJoCo, from the first RGB-D observations through release between two guides.
 
-Companion code for *How Contact-Induced Disturbance Changes the Value of Visual Information in Robotic Manipulation*, by Shengshuo Gong, Qiujie Shen and O. O. Varlamov.
+Companion code for *How Contact-Induced Disturbance Changes the Value of Visual Information in Robotic Manipulation*, by Shengshuo Gong and O. O. Varlamov.
 
 This repository implements **Study VI**, the independent replication and mixed-controller evaluation. It includes the simulator, feature generation, policy fitting, paired statistical analysis and trajectory checks. All experiments use simulated robots.
 
